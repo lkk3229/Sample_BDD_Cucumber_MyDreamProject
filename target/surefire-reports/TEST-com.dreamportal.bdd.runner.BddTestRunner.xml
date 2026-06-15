@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.dreamportal.bdd.runner.BddTestRunner" time="17.053" tests="9" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="cucumber.publish.quiet" value="true"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\kasaudha\.cache\selenium\chromedriver\win64\149.0.7827.115\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber\target\test-classes;C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber\target\classes;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-java\4.30.0\selenium-java-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-api\4.30.0\selenium-api-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.30.0\selenium-chrome-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.30.0\selenium-chromium-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-json\4.30.0\selenium-json-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.30.0\selenium-manager-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v132\4.30.0\selenium-devtools-v132-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v133\4.30.0\selenium-devtools-v133-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v134\4.30.0\selenium-devtools-v134-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.30.0\selenium-edge-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.30.0\selenium-firefox-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-http\4.30.0\selenium-http-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.30.0\selenium-ie-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.30.0\selenium-remote-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\guava\33.4.5-jre\guava-33.4.5-jre.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\kasaudha\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-api\1.48.0\opentelemetry-api-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-context\1.48.0\opentelemetry-context-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.48.0\opentelemetry-exporter-logging-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.48.0\opentelemetry-sdk-common-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.48.0\opentelemetry-sdk-extension-autoconfigure-spi-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.48.0\opentelemetry-sdk-extension-autoconfigure-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.48.0\opentelemetry-sdk-trace-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.48.0\opentelemetry-sdk-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.48.0\opentelemetry-sdk-metrics-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.48.0\opentelemetry-sdk-logs-1.48.0.jar;C:\Users\kasaudha\.m2\repository\net\bytebuddy\byte-buddy\1.17.2\byte-buddy-1.17.2.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-os\4.30.0\selenium-os-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.30.0\selenium-safari-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-support\4.30.0\selenium-support-4.30.0.jar;C:\Users\kasaudha\.m2\repository\io\github\bonigarcia\webdrivermanager\6.1.0\webdrivermanager-6.1.0.jar;C:\Users\kasaudha\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java\3.5.0\docker-java-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-core\3.5.0\docker-java-core-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-api\3.5.0\docker-java-api-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\kasaudha\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.0\docker-java-transport-httpclient5-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-transport\3.5.0\docker-java-transport-3.5.0.jar;C:\Users\kasaudha\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\kasaudha\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-lang3\3.17.0\commons-lang3-3.17.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\kasaudha\.m2\repository\net\java\dev\jna\jna-platform\5.13.0\jna-platform-5.13.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kasaudha\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-testng\7.18.1\cucumber-testng-7.18.1.jar;C:\Users\kasaudha\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\kasaudha\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\kasaudha\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.4\log4j-core-2.25.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.25.4\log4j-slf4j2-impl-2.25.4.jar;C:\Users\kasaudha\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\kasaudha\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\kasaudha\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kasaudha\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\kasaudha\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\kasaudha\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\kasaudha\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\kasaudha\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kasaudha\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kasaudha\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kasaudha\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\kasaudha\AppData\Local\Temp\surefire2614151555289068874\surefirebooter-20260615132241141_3.jar C:\Users\kasaudha\AppData\Local\Temp\surefire2614151555289068874 2026-06-15T13-22-40_836-jvmRun1 surefire-20260615132241141_1tmp surefire_0-20260615132241141_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber\target\test-classes;C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber\target\classes;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-java\4.30.0\selenium-java-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-api\4.30.0\selenium-api-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.30.0\selenium-chrome-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.30.0\selenium-chromium-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-json\4.30.0\selenium-json-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.30.0\selenium-manager-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v132\4.30.0\selenium-devtools-v132-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v133\4.30.0\selenium-devtools-v133-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v134\4.30.0\selenium-devtools-v134-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.30.0\selenium-edge-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.30.0\selenium-firefox-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-http\4.30.0\selenium-http-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.30.0\selenium-ie-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.30.0\selenium-remote-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\guava\33.4.5-jre\guava-33.4.5-jre.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\kasaudha\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\kasaudha\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-api\1.48.0\opentelemetry-api-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-context\1.48.0\opentelemetry-context-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.48.0\opentelemetry-exporter-logging-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.48.0\opentelemetry-sdk-common-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.48.0\opentelemetry-sdk-extension-autoconfigure-spi-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.48.0\opentelemetry-sdk-extension-autoconfigure-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.48.0\opentelemetry-sdk-trace-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.48.0\opentelemetry-sdk-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.48.0\opentelemetry-sdk-metrics-1.48.0.jar;C:\Users\kasaudha\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.48.0\opentelemetry-sdk-logs-1.48.0.jar;C:\Users\kasaudha\.m2\repository\net\bytebuddy\byte-buddy\1.17.2\byte-buddy-1.17.2.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-os\4.30.0\selenium-os-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.30.0\selenium-safari-driver-4.30.0.jar;C:\Users\kasaudha\.m2\repository\org\seleniumhq\selenium\selenium-support\4.30.0\selenium-support-4.30.0.jar;C:\Users\kasaudha\.m2\repository\io\github\bonigarcia\webdrivermanager\6.1.0\webdrivermanager-6.1.0.jar;C:\Users\kasaudha\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java\3.5.0\docker-java-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-core\3.5.0\docker-java-core-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-api\3.5.0\docker-java-api-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\kasaudha\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\kasaudha\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.5.0\docker-java-transport-httpclient5-3.5.0.jar;C:\Users\kasaudha\.m2\repository\com\github\docker-java\docker-java-transport\3.5.0\docker-java-transport-3.5.0.jar;C:\Users\kasaudha\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\kasaudha\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-lang3\3.17.0\commons-lang3-3.17.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\kasaudha\.m2\repository\net\java\dev\jna\jna-platform\5.13.0\jna-platform-5.13.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-java\7.18.1\cucumber-java-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-core\7.18.1\cucumber-core-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-gherkin\7.18.1\cucumber-gherkin-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.1\cucumber-gherkin-messages-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\datatable\7.18.1\datatable-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-plugin\7.18.1\cucumber-plugin-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\docstring\7.18.1\docstring-7.18.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\html-formatter\21.4.1\html-formatter-21.4.1.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\kasaudha\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\kasaudha\.m2\repository\io\cucumber\cucumber-testng\7.18.1\cucumber-testng-7.18.1.jar;C:\Users\kasaudha\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\kasaudha\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\kasaudha\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.4\log4j-core-2.25.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kasaudha\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.25.4\log4j-slf4j2-impl-2.25.4.jar;C:\Users\kasaudha\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\kasaudha\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\kasaudha\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\kasaudha\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\kasaudha\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\kasaudha\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\kasaudha\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\kasaudha\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\kasaudha\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\kasaudha\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\kasaudha\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\kasaudha\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\kasaudha\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\kasaudha"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\kasaudha\AppData\Local\Temp\surefire2614151555289068874\surefirebooter-20260615132241141_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="cucumber.plugin" value="pretty,html:target/cucumber-reports/cucumber.html,json:target/cucumber-reports/cucumber.json,rerun:target/rerun.txt"/>
+    <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
+    <property name="java.net.preferIPv4Stack" value="true"/>
+    <property name="user.name" value="kasaudha"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\kasaudha\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\kasaudha\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\kasaudha\OneDrive - Agilent Technologies\Desktop\Data\Jar\Workspace\MyDreams_BDD_Cucumber"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/C_Jar/eclipse-java-2025-09-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin/server;C:/C_Jar/eclipse-java-2025-09-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin;C:\Python314\Scripts\;C:\Python314\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\C_Jar\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Users\kasaudha\AppData\Local\Microsoft\WindowsApps;C:\Users\kasaudha\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.5\bin;C:\Users\kasaudha\AppData\Roaming\npm;C:\C_Jar\eclipse-java-2025-09-R-win32-x86_64\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.9+7-LTS-338"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;AI classifies Monster chase as bad&quot;, &quot;AI dream classification&quot;](1)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="0.742">
+    <system-out><![CDATA[2026-06-15 13:22:43.627 [main] INFO  com.dreamportal.bdd.core.ConfigManager - Loaded test configuration from config.properties
+2026-06-15 13:22:43.632 [main] INFO  com.dreamportal.bdd.reports.ExtentExecutionListener - Extent execution listener initialized
+
+@ui @smoke @regression
+Scenario: Summary metrics are correct                        # src/test/resources/features/total.feature:7
+
+@ui @smoke @regression
+Scenario: My Dreams opens diary and total in new tabs        # src/test/resources/features/home.feature:14
+
+@ai @regression @ui
+Scenario: AI classification aligns with all diary dreams             # src/test/resources/features/ai.feature:8
+
+@ui @smoke @regression
+Scenario: Recurring count is consistent with diary                # src/test/resources/features/total.feature:12
+
+@ui @smoke @regression
+Scenario: Loading sequence and main controls are visible     # src/test/resources/features/home.feature:7
+
+@ui @smoke @regression
+Scenario: Diary recurring dreams                                           # src/test/resources/features/diary.feature:13
+
+@ai @regression
+Scenario: AI classifies Monster chase as bad   # src/test/resources/features/ai.feature:13
+
+@ui @smoke @regression
+Scenario: Diary row count and data quality   # src/test/resources/features/diary.feature:7
+
+@ai @regression
+Scenario: AI classification aligns with Excel seed data # src/test/resources/features/ai.feature:18
+  Given AI validation is enabled                        # com.dreamportal.bdd.steps.DreamPortalSteps.ensureAiEnabled()
+  Given AI validation is enabled               # com.dreamportal.bdd.steps.DreamPortalSteps.ensureAiEnabled()
+  When AI classifies the dream "Monster chase" # com.dreamportal.bdd.steps.DreamPortalSteps.classifySingleDream(java.lang.String)
+  Then the AI result is "BAD"                  # com.dreamportal.bdd.steps.DreamPortalSteps.verifySingleClassification(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;AI classification aligns with Excel seed data&quot;, &quot;AI dream classification&quot;](2)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="2.293">
+    <system-out><![CDATA[  When AI validates all dreams from Excel seed data     # com.dreamportal.bdd.steps.DreamPortalSteps.validateAiAgainstExcel()
+  Then all Excel AI validations pass                    # com.dreamportal.bdd.steps.DreamPortalSteps.verifyAiExcelValidationPasses()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Loading sequence and main controls are visible&quot;, &quot;Home page behavior&quot;](3)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="12.867">
+    <system-out><![CDATA[2026-06-15 13:22:49.346 [TestNG-PoolService-4] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:49.346 [TestNG-PoolService-4] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: Diary row count and data quality
+2026-06-15 13:22:49.456 [TestNG-PoolService-8] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:49.456 [TestNG-PoolService-8] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: Summary metrics are correct
+2026-06-15 13:22:49.787 [TestNG-PoolService-5] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:49.787 [TestNG-PoolService-5] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: Diary recurring dreams
+2026-06-15 13:22:50.556 [TestNG-PoolService-6] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:50.558 [TestNG-PoolService-6] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: Loading sequence and main controls are visible
+2026-06-15 13:22:50.774 [TestNG-PoolService-7] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:50.776 [TestNG-PoolService-7] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: My Dreams opens diary and total in new tabs
+  Given the user opens the Dreams Diary page                               # com.dreamportal.bdd.steps.DreamPortalSteps.openDreamsDiaryPage()
+  Given the user opens the Dreams Diary page # com.dreamportal.bdd.steps.DreamPortalSteps.openDreamsDiaryPage()
+2026-06-15 13:22:50.882 [TestNG-PoolService-1] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:50.882 [TestNG-PoolService-1] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: AI classification aligns with all diary dreams
+  Given the user opens the Dreams Total page                 # com.dreamportal.bdd.steps.DreamPortalSteps.openDreamsTotalPage()
+  Given AI validation is enabled                                     # com.dreamportal.bdd.steps.DreamPortalSteps.ensureAiEnabled()
+  Then the diary contains exactly 10 entries # com.dreamportal.bdd.steps.DreamPortalSteps.verifyDiaryRowCount(int)
+2026-06-15 13:22:51.075 [TestNG-PoolService-9] INFO  com.dreamportal.bdd.core.DriverManager - Driver created: browser=chrome, headless=false
+2026-06-15 13:22:51.075 [TestNG-PoolService-9] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Starting UI scenario: Recurring count is consistent with diary
+  Given the user opens the Dream Portal home page            # com.dreamportal.bdd.steps.DreamPortalSteps.openHomePage()
+  Given the user opens the Dream Portal home page            # com.dreamportal.bdd.steps.DreamPortalSteps.openHomePage()
+  Given the user opens the Dreams Total page                      # com.dreamportal.bdd.steps.DreamPortalSteps.openDreamsTotalPage()
+  Then the loading animation is displayed initially          # com.dreamportal.bdd.steps.DreamPortalSteps.verifyLoadingAnimationVisible()
+  Then summary metrics are Good=6 Bad=4 Total=10 Recurring=2 # com.dreamportal.bdd.steps.DreamPortalSteps.verifySummaryMetrics(int,int,int,int)
+  Then recurring dreams include "Flying over mountains" and "Lost in maze" # com.dreamportal.bdd.steps.DreamPortalSteps.verifyRecurringDreamNames(java.lang.String,java.lang.String)
+  And good and bad dream totals add up to total dreams       # com.dreamportal.bdd.steps.DreamPortalSteps.verifySummarySanity()
+  And all dream types are either Good or Bad # com.dreamportal.bdd.steps.DreamPortalSteps.verifyDreamTypes()
+
+    Embedding final-state [image/png 210602 bytes]
+
+
+    Embedding final-state [image/png 220397 bytes]
+
+  Then the recurring total matches diary-derived recurring dreams # com.dreamportal.bdd.steps.DreamPortalSteps.verifyRecurringConsistency()
+
+    Embedding final-state [image/png 210602 bytes]
+
+  When the user waits for the loading animation to disappear # com.dreamportal.bdd.steps.DreamPortalSteps.waitForLoadingToDisappear()
+  And each diary row is complete             # com.dreamportal.bdd.steps.DreamPortalSteps.verifyRowsComplete()
+  When the user waits for the loading animation to disappear # com.dreamportal.bdd.steps.DreamPortalSteps.waitForLoadingToDisappear()
+
+    Embedding final-state [image/png 220397 bytes]
+
+  Then the main content and My Dreams button are visible     # com.dreamportal.bdd.steps.DreamPortalSteps.verifyMainContentAndButton()
+  When AI validates all unique diary dreams against table categories # com.dreamportal.bdd.steps.DreamPortalSteps.validateAiAgainstDiary()
+  Then all AI diary validations pass                                 # com.dreamportal.bdd.steps.DreamPortalSteps.verifyAiDiaryValidationPasses()
+  And the home page stats include 10 dreams and 7 days       # com.dreamportal.bdd.steps.DreamPortalSteps.verifyHomeStats(int,int)
+  And the user clicks the My Dreams button                   # com.dreamportal.bdd.steps.DreamPortalSteps.clickMyDreamsButton()
+  Then two new tabs open for diary and total pages           # com.dreamportal.bdd.steps.DreamPortalSteps.verifyTabsOpened()
+
+    Embedding final-state [image/png 220397 bytes]
+
+
+    Embedding final-state [image/png 235640 bytes]
+
+
+    Embedding final-state [image/png 235834 bytes]
+
+2026-06-15 13:22:57.550 [TestNG-PoolService-6] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: Loading sequence and main controls are visible
+]]></system-out>
+    <system-err><![CDATA[Jun 15, 2026 1:22:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 149
+Jun 15, 2026 1:22:50 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 149.0.7827.104. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.30.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Diary row count and data quality&quot;, &quot;Dreams diary quality&quot;](4)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.08">
+    <system-out><![CDATA[2026-06-15 13:22:57.762 [TestNG-PoolService-4] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: Diary row count and data quality
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Diary recurring dreams&quot;, &quot;Dreams diary quality&quot;](5)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.091">
+    <system-out><![CDATA[2026-06-15 13:22:57.773 [TestNG-PoolService-5] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: Diary recurring dreams
+2026-06-15 13:22:57.773 [TestNG-PoolService-1] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: AI classification aligns with all diary dreams
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;AI classification aligns with all diary dreams&quot;, &quot;AI dream classification&quot;](6)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.091"/>
+  <testcase name="runScenario[&quot;Summary metrics are correct&quot;, &quot;Dream totals integrity&quot;](7)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.143">
+    <system-out><![CDATA[2026-06-15 13:22:57.825 [TestNG-PoolService-8] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: Summary metrics are correct
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;My Dreams opens diary and total in new tabs&quot;, &quot;Home page behavior&quot;](8)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.319">
+    <system-out><![CDATA[2026-06-15 13:22:58.002 [TestNG-PoolService-7] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: My Dreams opens diary and total in new tabs
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Recurring count is consistent with diary&quot;, &quot;Dream totals integrity&quot;](9)" classname="com.dreamportal.bdd.runner.BddTestRunner" time="13.367">
+    <system-out><![CDATA[2026-06-15 13:22:58.048 [TestNG-PoolService-9] INFO  com.dreamportal.bdd.hooks.CucumberHooks - Completed UI scenario: Recurring count is consistent with diary
+]]></system-out>
+  </testcase>
+</testsuite>
